@@ -1,3 +1,7 @@
+
+EDIT: try my new program https://github.com/marek7400/shotscroll
+
+
 Chrome Capture full size screenshot
 
 Install AutohotkeyV2 https://www.autohotkey.com/v2/
